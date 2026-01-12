@@ -1,0 +1,146 @@
+SECURITY RESEARCH AND EDUCATIONAL LICENSE v1.0
+
+================================================================================
+PREAMBLE
+================================================================================
+
+This license governs the use of software tools designed for security research
+and educational purposes. The primary intent is to promote cybersecurity
+education, responsible disclosure, and system hardening.
+
+================================================================================
+SECTION 1: DEFINITIONS
+================================================================================
+
+1.1 "Software" refers to the source code, binaries, documentation, and related
+    materials provided under this license.
+
+1.2 "Authorized Use" refers to activities conducted with explicit permission
+    on systems either owned by the user or explicitly authorized for testing.
+
+1.3 "Educational Environment" refers to controlled settings such as:
+    - Academic institutions and training facilities
+    - CTF (Capture The Flag) competitions
+    - Authorized penetration testing engagements
+    - Personal lab environments with no external connectivity
+
+1.4 "Production System" refers to any system serving real users or containing
+    non-test data.
+
+================================================================================
+SECTION 2: GRANT OF LICENSE
+================================================================================
+
+2.1 PERMITTED USES:
+    You are granted the right to use, study, modify, and distribute the
+    Software ONLY for:
+    
+    a) Educational purposes in controlled environments
+    b) Security research with proper authorization
+    c) Improving system security through defensive testing
+    d) Academic research with institutional approval
+    e) Preparation for recognized cybersecurity certifications
+
+2.2 DISTRIBUTION:
+    You may distribute the Software provided that:
+    a) This license remains intact and unmodified
+    b) All copyright notices are preserved
+    c) The Software is not sold for profit without explicit permission
+    d) Recipients are made aware of these terms
+
+================================================================================
+SECTION 3: RESTRICTIONS AND PROHIBITIONS
+================================================================================
+
+3.1 STRICTLY PROHIBITED:
+    You may NOT use the Software for:
+    
+    a) Unauthorized access to computer systems
+    b) Testing systems without explicit written permission
+    c) Malicious activities or cybercrime
+    d) Disrupting production services
+    e) Violating any applicable laws or regulations
+    f) Commercial exploitation without permission
+    g) Weaponization or integration into malware
+
+3.2 SPECIFIC WARNINGS:
+    a) Do not run on production systems
+    b) Do not test systems you do not own or lack permission to test
+    c) Do not use against individuals without consent
+    d) Do not violate data protection laws
+
+================================================================================
+SECTION 4: DISCLAIMERS AND LIMITATIONS
+================================================================================
+
+4.1 NO WARRANTY:
+    THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND.
+    The author disclaims all warranties, including merchantability and
+    fitness for a particular purpose.
+
+4.2 NO LIABILITY:
+    IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR:
+    a) Any damages resulting from Software use
+    b) Legal violations committed by users
+    c) System damage, data loss, or security breaches
+    d) Any direct, indirect, incidental, or consequential damages
+
+4.3 USER RESPONSIBILITY:
+    You assume ALL risks and responsibilities for:
+    a) Complying with all applicable laws
+    b) Obtaining proper authorization before testing
+    c) Using the Software ethically and responsibly
+    d) Protecting systems and data during testing
+
+================================================================================
+SECTION 5: ETHICAL USE REQUIREMENTS
+================================================================================
+
+5.1 AUTHORIZATION:
+    You must obtain written permission before testing any system you do not own.
+
+5.2 DOCUMENTATION:
+    Maintain records of authorization and testing scope.
+
+5.3 RESPONSIBLE DISCLOSURE:
+    If vulnerabilities are discovered, follow responsible disclosure practices:
+    a) Notify affected parties privately
+    b) Allow reasonable time for remediation
+    c) Do not publicly disclose before fixes are available
+
+5.4 DATA PROTECTION:
+    Do not access, copy, or exfiltrate sensitive data during testing.
+
+================================================================================
+SECTION 6: LEGAL COMPLIANCE
+================================================================================
+
+6.1 GOVERNING LAW:
+    This license shall be governed by applicable international laws.
+
+6.2 EXPORT CONTROLS:
+    The Software may be subject to export control regulations.
+    You are responsible for compliance with all export laws.
+
+================================================================================
+SECTION 7: VIOLATIONS AND ENFORCEMENT
+================================================================================
+
+7.1 LICENSE TERMINATION:
+    Violation of any term automatically terminates your rights under this license.
+
+================================================================================
+SECTION 8: ACKNOWLEDGEMENT
+================================================================================
+
+BY USING THIS SOFTWARE, YOU ACKNOWLEDGE THAT:
+
+1. You have read and understand this license
+2. You accept full responsibility for your actions
+3. You will use the Software only for authorized purposes
+4. You understand the legal consequences of misuse
+
+================================================================================
+VERSION: 1.0
+EFFECTIVE DATE: [11.01.2026]
+================================================================================
